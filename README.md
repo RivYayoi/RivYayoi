@@ -21,11 +21,6 @@
     <img src="https://img.shields.io/badge/MySQL-553D1F?style=flat-square&logo=mysql&logoColor=white" />
 </p>
 
-## 🐧My Blog
-
-欢迎来到我的博客玩————
-Http://yayoi.top
-
 <p align="right">
     <a href="https://github-stats-extended.vercel.app/api/top-langs?username=RivYayoi&langs_count=3">
         <img src="https://github-stats-extended.vercel.app/api/top-langs?username=RivYayoi&langs_count=3" alt="GitHub Stats" />
