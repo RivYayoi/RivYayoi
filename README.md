@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Shangjiang Yayoi — A few tricks for fun. No one knows I'm an immortal." src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:220B29,48:690D36,100:B6152B&amp;height=218&amp;section=header&amp;text=Shangjiang%20Yayoi&amp;fontColor=FFFFFF&amp;fontSize=56&amp;fontAlignY=32&amp;desc=A%20few%20tricks%20for%20fun.%20No%20one%20knows%20I%27m%20an%20immortal.&amp;descAlignY=54&amp;descSize=17" />
+  <img width="100%" alt="Shangjiang Yayoi — A few tricks for fun. No one knows I'm an immortal." src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:220B29,48:690D36,100:B6152B&amp;height=218&amp;section=header&amp;text=上江%20Yayoi&amp;fontColor=FFFFFF&amp;fontSize=56&amp;fontAlignY=32&amp;desc=A%20few%20tricks%20for%20fun.%20No%20one%20knows%20I%27m%20an%20immortal.&amp;descAlignY=54&amp;descSize=17" />
 </p>
 
 <p align="center">
