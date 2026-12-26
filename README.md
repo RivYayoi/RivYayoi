@@ -20,7 +20,6 @@
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | **[RPG Maker MCP](https://github.com/RivYayoi/RPG-MakerMV-MCP)** | Lets AI assistants edit maps, events, and game data in RPG Maker MV and MZ. | TypeScript |
-| **[MV Editor for Android](https://github.com/RivYayoi/RPG-Maker-MV-For-Android)** | A work-in-progress Android port of the RPG Maker MV editor. | Java |
 | **[2Bili](https://github.com/RivYayoi/2Bili)** | A Bilibili client for desktop and Android with live on-screen comments. | Flutter · Dart |
 
 ## Languages & tools
