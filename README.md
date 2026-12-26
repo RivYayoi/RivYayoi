@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://yayoi.top"><strong>Blog</strong></a>
+  //<a href="https://yayoi.top"><strong>Blog</strong></a>
   &nbsp; · &nbsp;
   <a href="mailto:19304622127@163.com"><strong>Email me</strong></a>
   &nbsp; · &nbsp;
