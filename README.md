@@ -1,28 +1,53 @@
-<div align="center">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=d91c25&height=260&section=header&text=Shangjiang%20Yayoi&fontSize=76&animation=fadeIn&fontAlignY=34&desc=A%20few%20tricks%20for%20fun.%20No%20one%20knows%20I%27m%20an%20immortal.&descAlignY=58&descAlign=50&descSize=18"
-        width="100%" alt="Shangjiang Yayoi — A few tricks for fun. No one knows I'm an immortal." />
-</div>
-
-## 👋 Hi, I'm Shangjiang!
-
-I'm an aspiring **indie developer** and **full-stack engineer**.
-
-📧 [19304622127@163.com](mailto:19304622127@163.com)
-
-<p align="left">
-    <img src="https://img.shields.io/badge/Java-6A621F?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMDA3NEJEIiBkPSJNNDcuNjE3IDk4LjEycy00Ljc2NyAyLjc3NCAzLjM5NyAzLjcxYzkuODkyIDEuMTMgMTQuOTQ3Ljk2OCAyNS44NDUtMS4wOTIgMCAwIDIuODcxIDEuNzk1IDYuODczIDMuMzUxLTI0LjQzOSAxMC40Ny01NS4zMDgtLjYwNy0zNi4xMTUtNS45Njl6bS0yLjk4OC0xMy42NjVzLTUuMzQ4IDMuOTU5IDIuODIzIDQuODA1YzEwLjU2NyAxLjA5MSAxOC45MSAxLjE4IDMzLjM1NC0xLjYgMCAwIDEuOTkzIDIuMDI1IDUuMTMyIDMuMTMxLTI5LjU0MiA4LjY0LTYyLjQ0Ni42OC00MS4zMDktNi4zMzZ6Ii8+PHBhdGggZmlsbD0iI0VBMkQyRSIgZD0iTTY5LjgwMiA2MS4yNzFjNi4wMjUgNi45MzUtMS41OCAxMy4xNy0xLjU4IDEzLjE3czE1LjI4OS03Ljg5MSA4LjI2OS0xNy43NzdjLTYuNTU5LTkuMjE1LTExLjU4Ny0xMy43OTIgMTUuNjM1LTI5LjU4IDAgLjAwMS00Mi43MzEgMTAuNjctMjIuMzI0IDM0LjE4N3oiLz48cGF0aCBmaWxsPSIjMDA3NEJEIiBkPSJNMTAyLjEyMyAxMDguMjI5czMuNTI5IDIuOTEtMy44ODggNS4xNTljLTE0LjEwMiA0LjI3Mi01OC43MDYgNS41Ni03MS4wOTQuMTcxLTQuNDUxLTEuOTM4IDMuODk5LTQuNjI1IDYuNTI2LTUuMTkyIDIuNzM5LS41OTMgNC4zMDMtLjQ4NSA0LjMwMy0uNDg1LTQuOTUzLTMuNDg3LTMyLjAxMyA2Ljg1LTEzLjc0MyA5LjgxNSA0OS44MjEgOC4wNzYgOTAuODE3LTMuNjM3IDc3Ljg5Ni05LjQ2OHpNNDkuOTEyIDcwLjI5NHMtMjIuNjg2IDUuMzg5LTguMDMzIDcuMzQ4YzYuMTg4LjgyOCAxOC41MTguNjM4IDMwLjAxMS0uMzI2IDkuMzktLjc4OSAxOC44MTMtMi40NzQgMTguODEzLTIuNDc0cy0zLjMwOCAxLjQxOS01LjcwNCAzLjA1M2MtMjMuMDQyIDYuMDYxLTY3LjU0NCAzLjIzOC01NC43MzEtMi45NTggMTAuODMyLTUuMjM5IDE5LjY0NC00LjY0MyAxOS42NDQtNC42NDN6bTQwLjY5NyAyMi43NDdjMjMuNDIxLTEyLjE2NyAxMi41OTEtMjMuODYgNS4wMzItMjIuMjg1LTEuODQ4LjM4NS0yLjY3Ny43Mi0yLjY3Ny43MnMuNjg4LTEuMDc5IDItMS41NDNjMTQuOTUzLTUuMjU1IDI2LjQ1MSAxNS41MDMtNC44MjMgMjMuNzI1IDAtLjAwMi4zNTktLjMyNy40NjgtLjYxN3oiLz48cGF0aCBmaWxsPSIjRUEyRDJFIiBkPSJNNzYuNDkxIDEuNTg3Uzg5LjQ1OSAxNC41NjMgNjQuMTg4IDM0LjUxYy0yMC4yNjYgMTYuMDA2LTQuNjIxIDI1LjEzLS4wMDcgMzUuNTU5LTExLjgzMS0xMC42NzMtMjAuNTA5LTIwLjA3LTE0LjY4OC0yOC44MTVDNTguMDQxIDI4LjQyIDgxLjcyMiAyMi4xOTUgNzYuNDkxIDEuNTg3eiIvPjxwYXRoIGZpbGw9IiMwMDc0QkQiIGQ9Ik01Mi4yMTQgMTI2LjAyMWMyMi40NzYgMS40MzcgNTctLjggNTcuODE3LTExLjQzNiAwIDAtMS41NzEgNC4wMzItMTguNTc3IDcuMjMxLTE5LjE4NiAzLjYxMi00Mi44NTQgMy4xOTEtNTYuODg3Ljg3NCAwIC4wMDEgMi44NzUgMi4zODEgMTcuNjQ3IDMuMzMxeiIvPjwvc3ZnPg==&logoColor=white" />
-    <img src="https://img.shields.io/badge/C%2FC%2B%2B-582D80?style=flat-square&logo=cplusplus&logoColor=white" />
-    <img src="https://img.shields.io/badge/JavaScript-0D624D?style=flat-square&logo=javascript&logoColor=white" />
-    <img src="https://img.shields.io/badge/Codex-74334E?style=flat-square&logo=openaigym&logoColor=white" />
-    <img src="https://img.shields.io/badge/Node.js-714723?style=flat-square&logo=node.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/IntelliJ%20IDEA-227C18?style=flat-square&logo=intellijidea&logoColor=white" />
-    <img src="https://img.shields.io/badge/Visual%20Studio-29783C?style=flat-square&logo=dotnet&logoColor=white" />
-    <img src="https://img.shields.io/badge/Hexo-4A347A?style=flat-square&logo=hexo&logoColor=white" />
-    <img src="https://img.shields.io/badge/MySQL-553D1F?style=flat-square&logo=mysql&logoColor=white" />
+<p align="center">
+  <img width="100%" alt="Shangjiang Yayoi — A few tricks for fun. No one knows I'm an immortal." src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:220B29,48:690D36,100:B6152B&amp;height=218&amp;section=header&amp;text=Shangjiang%20Yayoi&amp;fontColor=FFFFFF&amp;fontSize=56&amp;fontAlignY=32&amp;desc=A%20few%20tricks%20for%20fun.%20No%20one%20knows%20I%27m%20an%20immortal.&amp;descAlignY=54&amp;descSize=17" />
 </p>
 
-<p align="right">
-    <a href="https://github-stats-extended.vercel.app/api/top-langs?username=RivYayoi&langs_count=3">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs?username=RivYayoi&langs_count=3" alt="GitHub Stats" />
-    </a>
+<p align="center">
+  <strong>Aspiring indie developer &amp; full-stack engineer</strong><br />
+  I build tools for RPG Maker and cross-platform apps with Flutter.
+</p>
+
+<p align="center">
+  <a href="https://yayoi.top"><strong>Blog</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:19304622127@163.com"><strong>Email me</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/RivYayoi?tab=repositories"><strong>All repositories ↗</strong></a>
+</p>
+
+## Selected projects
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[RPG Maker MCP](https://github.com/RivYayoi/RPG-MakerMV-MCP)** | Lets AI assistants edit maps, events, and game data in RPG Maker MV and MZ. | TypeScript |
+| **[MV Editor for Android](https://github.com/RivYayoi/RPG-Maker-MV-For-Android)** | A work-in-progress Android port of the RPG Maker MV editor. | Java |
+| **[2Bili](https://github.com/RivYayoi/2Bili)** | A Bilibili client for desktop and Android with live on-screen comments. | Flutter · Dart |
+
+## Languages & tools
+
+<p align="center">
+  <img alt="Java" src="https://img.shields.io/badge/Java-8C2142?style=flat&amp;logo=openjdk&amp;logoColor=ffffff" />
+  <img alt="C/C++" src="https://img.shields.io/badge/C%2FC%2B%2B-8C2142?style=flat&amp;logo=cplusplus&amp;logoColor=ffffff" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-8C2142?style=flat&amp;logo=javascript&amp;logoColor=ffffff" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-8C2142?style=flat&amp;logo=typescript&amp;logoColor=ffffff" />
+  <img alt="Dart" src="https://img.shields.io/badge/Dart-8C2142?style=flat&amp;logo=dart&amp;logoColor=ffffff" />
+</p>
+
+<p align="center">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-343344?style=flat&amp;logo=flutter&amp;logoColor=ffffff" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-343344?style=flat&amp;logo=nodedotjs&amp;logoColor=ffffff" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-343344?style=flat&amp;logo=mysql&amp;logoColor=ffffff" />
+  <img alt="Hexo" src="https://img.shields.io/badge/Hexo-343344?style=flat&amp;logo=hexo&amp;logoColor=ffffff" />
+  <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ%20IDEA-343344?style=flat&amp;logo=intellijidea&amp;logoColor=ffffff" />
+  <img alt="Visual Studio" src="https://img.shields.io/badge/Visual%20Studio-343344?style=flat" />
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-343344?style=flat" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/RivYayoi?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=RivYayoi&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=00000000&amp;text_color=D9DEE8&amp;hide_title=true&amp;card_width=460" />
+      <img width="460" alt="Most used languages across my public repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=RivYayoi&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=00000000&amp;text_color=424B5B&amp;hide_title=true&amp;card_width=460" />
+    </picture>
+  </a>
 </p>
