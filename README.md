@@ -19,8 +19,8 @@
 
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
-| **[RPG Maker MCP](https://github.com/RivYayoi/RPG-MakerMV-MCP)** | Lets AI assistants edit maps, events, and game data in RPG Maker MV and MZ. | TypeScript |
-| **[2Bili](https://github.com/RivYayoi/2Bili)** | A Bilibili client for desktop and Android with live on-screen comments. | Flutter · Dart |
+| **[CloudBench](https://github.com/RivYayoi/CloudBench)** | A native macOS CPU benchmark tool based on the CPU-Z Bench 17.01.64 cloud rendering algorithm, for Intel and Apple silicon. | Swift · C |
+| **[FA608PM Hackintosh Drivers](https://github.com/RivYayoi/FA608PM-Hackintosh-Drivers)** | EFI, drivers, and patches that bring Wi-Fi, hybrid dual-display, and Ethernet to macOS Tahoe on an ASUS FA608PM laptop. | OpenCore · Shell |
 
 ## Languages & tools
 
